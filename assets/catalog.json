@@ -1,0 +1,1192 @@
+{
+ "video_effects": {
+  "crash_zoom": "💥 Crash Zoom (Giật sét đánh)",
+  "quake_hit": "🌋 Rung chấn cực mạnh (Quake Hit)",
+  "zoom_punch": "🥊 Zoom nhấn nảy mạnh (Punch)",
+  "recoil_kick": "🚀 Giật lùi phản lực (Recoil)",
+  "rgb_glitch": "⚡ Nhiễu sóng Glitch & Tách RGB",
+  "strobe_flash": "💡 Chớp sáng giật nhịp (Strobe)",
+  "spin_punch": "🌀 Xoay vặn giật góc (Dutch Tilt)",
+  "shockwave": "🌊 Sóng xung kích chấn động",
+  "face_zoom": "🔍 Zoom cận mặt kịch tính",
+  "shake": "📳 Rung máy chấn động",
+  "slow_zoom": "🎥 Zoom chậm dồn dập",
+  "bw_flash": "🎬 Đen trắng chớp giật",
+  "pulse": "💓 Phóng dập theo nhịp",
+  "glow_pop": "✨ Bừng sáng rực rỡ",
+  "bw_to_color": "🎞️ Đen trắng → bừng màu",
+  "vignette_focus": "🎯 Tối viền dồn tiêu điểm",
+  "light_sweep": "💫 Ánh quét bóng loáng",
+  "sparkle": "⭐ Hạt sáng lấp lánh",
+  "confetti": "🎉 Pháo giấy ăn mừng",
+  "blur_bg": "🌫️ Làm mờ hình nền",
+  "handheld": "📹 Rung tay máy quay"
+ },
+ "transitions": {
+  "whoosh_slide": "Lia trượt",
+  "white_flash": "Nháy trắng",
+  "glitch": "Nhiễu glitch",
+  "zoom_blur": "Phóng nhòe",
+  "spin_blur": "Xoay nhòe",
+  "whip_up": "Lia dọc",
+  "flash_zoom": "Chớp trắng + phóng",
+  "dip_black": "Mờ qua đen",
+  "shutter": "Rèm khép mở",
+  "iris": "Khẩu độ tròn",
+  "light_leak": "Vệt sáng ấm",
+  "streak": "Vệt sáng lướt"
+ },
+ "text_effects": {
+  "pop_big": "Nảy to",
+  "pop_3d": "Chữ khối 3D",
+  "scene_list": "Cảnh: danh sách thẻ (A | B | C)",
+  "scene_check": "Cảnh: checklist ✓",
+  "scene_compare": "Cảnh: trước ⟶ giờ (gạch cái cũ)",
+  "scene_number": "Cảnh: con số lớn",
+  "scene_strike": "Cảnh: gạch cái cũ",
+  "scene_progress": "Cảnh: việc xong 100%",
+  "scene_chart": "Cảnh: biểu đồ đi lên",
+  "scene_chat": "Cảnh: khung chat → kết luận",
+  "scene_terminal": "Cảnh: AI gõ lệnh tự làm",
+  "scene_focus": "Cảnh: thu người nói vào khung + chú thích",
+  "scene_ring": "Cảnh: vòng tròn % chạy",
+  "scene_flow": "Cảnh: sơ đồ bước ↓",
+  "scene_crm": "Cảnh: mô hình hệ thống CRM & gom data đa kênh",
+  "scene_pipeline": "Cảnh: dây chuyền vận hành động (hạt dữ liệu chạy)",
+  "scene_modules": "Cảnh: kiến trúc mô-đun ghép nối (Khách hàng, KPI, Doanh thu)",
+  "scene_funnel": "Cảnh: phễu chuyển đổi & đồng bộ dữ liệu",
+  "scene_quote": "Cảnh: trích dẫn in nghiêng",
+  "scene_highlight": "Cảnh: câu nhấn tô nền",
+  "scene_grid": "Cảnh: lưới tính năng 2 cột",
+  "scene_vs": "Cảnh: A vs B",
+  "scene_cta": "Cảnh: kêu gọi comment ↓↓↓",
+  "scene_hud_agent": "Cảnh: Quét HUD & Mạng lưới AI Agent BĐS",
+  "scene_realtor_flow": "Cảnh: Cửa sổ RealtorOS 4 bước tự động hóa",
+  "scene_zalo_proof": "Cảnh: Thẻ bằng chứng chốt deal BĐS & tin nhắn Zalo",
+  "scene_poster_workshop": "Cảnh: Poster Hội thảo BĐS & Nút CTA vàng",
+  "scene_highlighter": "Cảnh: Bút dạ quang quét dòng văn bản (Highlighter)",
+  "scene_redacted": "Cảnh: Giải mã tài liệu tuyệt mật (Redacted)",
+  "scene_dossier": "Cảnh: Bảng hồ sơ điều tra & Dấu đỏ tuyệt mật (Dossier)",
+  "scene_tape": "Cảnh: Dải băng cảnh báo vắt chéo (Caution Tape)",
+  "scene_sticky": "Cảnh: Giấy ghi chú Post-it dán băng keo (Sticky Note)",
+  "scene_breaking": "Cảnh: Dải tin tức khẩn cấp dưới chân (Breaking News)",
+  "scene_magnifier": "Cảnh: Kính lúp soi phóng đại chi tiết (Magnifier)",
+  "typewriter": "Gõ phím",
+  "slide_in": "Trượt vào",
+  "text_behind_head": "Chữ sau đầu"
+ },
+ "scene_themes": {
+  "dossier": "Hồ sơ điều tra – Vàng dạ quang & Đỏ mật",
+  "realestate": "Bất động sản – Ngọc bích & Vàng kim",
+  "tech_saas": "Công nghệ SaaS – Cyan neon & Deep space",
+  "hinton_reels": "Hinton Reels – Vàng hổ phách & Đen mun",
+  "editorial": "Editorial – chữ có chân, nền tối",
+  "minimal": "Tối giản – Xám than & Bạc",
+  "glass": "Kính mờ – xanh lá",
+  "pastel": "Pastel – hồng",
+  "dark": "Đỏ đen – terminal"
+ },
+ "subtitle_styles": {
+  "serif_line": "Chữ có chân 1 dòng (Editorial)",
+  "keyword_big": "Từ khóa to 2 tầng (Hinton Reels)",
+  "highlight_word": "Chữ đang đọc đổi màu",
+  "plain": "Không đổi màu",
+  "box": "Nền hộp"
+ },
+ "image_layouts": {
+  "video_overlay": "Khung video nổi (tùy chỉnh vị trí, to nhỏ)",
+  "pointing_showcase": "Màn hình lớn tại điểm chỉ tay (Pointing Showcase)",
+  "leader_card": "Thẻ chỉ dẫn chủ thể (Leader Line)",
+  "card_focus": "Thu nhỏ người + thẻ ảnh có nhãn (Hinton Reels)",
+  "broll_full": "Video toàn màn hình (B-roll)",
+  "pip_card": "Thẻ ảnh góc",
+  "cutout_sticker": "Sticker viền trắng",
+  "split_top": "Chia đôi (ảnh trên)",
+  "behind_head": "Ảnh sau đầu",
+  "ken_burns": "Ken Burns",
+  "polaroid_drop": "Polaroid rơi",
+  "stack_list": "Xếp chồng 1-2-3",
+  "proof_zoom": "Phóng bằng chứng",
+  "before_after": "Trước / sau",
+  "mask_reveal": "Lộ dần hình tròn",
+  "zoom_through": "Phóng xuyên"
+ },
+ "image_anims": {
+  "pop": "Nảy",
+  "slide": "Trượt",
+  "whip": "Lia nhanh",
+  "fade": "Mờ dần",
+  "drop": "Rơi"
+ },
+ "luts": {
+  "none": "Không",
+  "sang": "Sang trọng ấm",
+  "nang_dong": "Rực rỡ",
+  "toi_gian": "Dịu nhẹ",
+  "dien_anh": "Điện ảnh",
+  "am_ap": "Ấm áp",
+  "lanh": "Trong trẻo lạnh",
+  "trang_den": "Trắng đen"
+ },
+ "default_sfx": {
+  "pop_big": "pop",
+  "slide_in": "swoosh",
+  "typewriter": "click",
+  "text_behind_head": "whoosh",
+  "crash_zoom": "boom",
+  "quake_hit": "boom",
+  "zoom_punch": "boom",
+  "recoil_kick": "boom",
+  "rgb_glitch": "buzz",
+  "strobe_flash": "camera",
+  "spin_punch": "whoosh",
+  "shockwave": "boom",
+  "face_zoom": "boom",
+  "slow_zoom": null,
+  "shake": "boom",
+  "blur_bg": null,
+  "bw_flash": "buzz",
+  "whoosh_slide": "whoosh",
+  "white_flash": "camera",
+  "glitch": "buzz",
+  "zoom_blur": "whoosh",
+  "spin_blur": "whoosh",
+  "whip_up": "whoosh",
+  "flash_zoom": "camera",
+  "dip_black": null,
+  "shutter": "camera",
+  "iris": "swoosh",
+  "light_leak": null,
+  "streak": "swoosh",
+  "handheld": null,
+  "bw_to_color": null,
+  "pulse": null,
+  "glow_pop": null,
+  "vignette_focus": null,
+  "light_sweep": "ting",
+  "sparkle": "ting",
+  "confetti": "pop",
+  "pop_3d": "pop",
+  "scene_highlighter": "whoosh",
+  "scene_redacted": "buzz",
+  "scene_dossier": "boom",
+  "scene_tape": "boom",
+  "scene_sticky": "pop",
+  "scene_breaking": "camera",
+  "scene_magnifier": "ting",
+  "image": "swoosh",
+  "money": "cash",
+  "number": "ting",
+  "warning": "buzz"
+ },
+ "sfx": {
+  "boom": [
+   "boom_1.wav",
+   "boom_2.wav",
+   "boom_3.wav",
+   "boom_4.wav",
+   "boom_5.wav"
+  ],
+  "buzz": [
+   "buzz_1.wav",
+   "buzz_2.wav",
+   "buzz_3.wav",
+   "buzz_4.wav",
+   "buzz_5.wav"
+  ],
+  "camera": [
+   "camera_1.wav",
+   "camera_2.wav",
+   "camera_3.wav",
+   "camera_4.wav",
+   "camera_5.wav"
+  ],
+  "cash": [
+   "cash_1.wav",
+   "cash_2.wav",
+   "cash_3.wav",
+   "cash_4.wav",
+   "cash_5.wav"
+  ],
+  "click": [
+   "click_1.wav",
+   "click_2.wav",
+   "click_3.wav",
+   "click_4.wav",
+   "click_5.wav"
+  ],
+  "pop": [
+   "pop_1.wav",
+   "pop_2.wav",
+   "pop_3.wav",
+   "pop_4.wav",
+   "pop_5.wav"
+  ],
+  "swoosh": [
+   "swoosh_1.wav",
+   "swoosh_2.wav",
+   "swoosh_3.wav",
+   "swoosh_4.wav",
+   "swoosh_5.wav"
+  ],
+  "ting": [
+   "ting_1.wav",
+   "ting_2.wav",
+   "ting_3.wav",
+   "ting_4.wav",
+   "ting_5.wav"
+  ],
+  "u_01_boom_geomorphism": [
+   "sound.mp3"
+  ],
+  "u_02_relaxing_guitar_loop_v5_idoberg": [
+   "sound.mp3"
+  ],
+  "u_03_descent_whoosh_long": [
+   "sound.mp3"
+  ],
+  "u_04_riser_wildfire_soundreality": [
+   "sound.mp3"
+  ],
+  "u_05_downfall_3_soundreality": [
+   "sound.mp3"
+  ],
+  "u_06_traimory_mega_horn_angry_siren_f": [
+   "sound.mp3"
+  ],
+  "u_07_large_underwater_explosion_daviddumai": [
+   "sound.mp3"
+  ],
+  "u_08_epic_hybrid_logo_ivan_luzan": [
+   "sound.mp3"
+  ],
+  "u_09_cinematic_music_sketches_11_cinematic": [
+   "sound.mp3"
+  ],
+  "u_10_horror_hit_logo_alex_kizenkov": [
+   "sound.mp3"
+  ],
+  "u_11_rock_cinematic_lordsonny": [
+   "sound.mp3"
+  ],
+  "u_12_cinematic_sound_effect_diamond_tunes": [
+   "sound.mp3"
+  ],
+  "u_13_062864_ese_freesound_community": [
+   "sound.mp3"
+  ],
+  "u_14_riser_woosh_corporate_moodmode": [
+   "sound.mp3"
+  ],
+  "u_15_dark_engine_logo_alex_kizenkov": [
+   "sound.mp3"
+  ],
+  "u_16_soft_piano_100_bpm_royalty_free_music": [
+   "sound.mp3"
+  ],
+  "u_17_bang_soulprodmusic": [
+   "sound.mp3"
+  ],
+  "u_18_cinematic_designed_sci_fi_whoosh_tran": [
+   "sound.mp3"
+  ],
+  "u_19_biodynamic_impact_braam_tonal_dark_br": [
+   "sound.mp3"
+  ],
+  "u_20_astral_creepy_dark_logo_soulprodmusic": [
+   "sound.mp3"
+  ],
+  "u_cartoon_cartoon_upright_bass_and_violin_piz": [
+   "cartoon_upright_bass_and_violin_pizz_run_up_accent.mp3"
+  ],
+  "u_click_mountain_audio_rotating_dial_clicks_s": [
+   "mountain_audio_rotating_dial_clicks_sound_1.mp3",
+   "mountain_audio_rotating_dial_clicks_sound_2.mp3",
+   "mountain_audio_rotating_dial_clicks_sound_3.mp3",
+   "mountain_audio_rotating_dial_clicks_sound_4.mp3",
+   "mountain_audio_rotating_dial_clicks_sound_5.mp3",
+   "mountain_audio_rotating_dial_clicks_sound_6.mp3"
+  ],
+  "u_dark_hit_stereo_nuts_dark_cinematic_intro_m": [
+   "stereo_nuts_dark_cinematic_intro_main.mp3"
+  ],
+  "u_dark_hit_stereo_nuts_dark_cinematic_intro_s": [
+   "stereo_nuts_dark_cinematic_intro_short_1.mp3",
+   "stereo_nuts_dark_cinematic_intro_short_2.mp3"
+  ],
+  "u_impact_creepy_cinematic_impact_1": [
+   "creepy_cinematic_impact_1.wav"
+  ],
+  "u_impact_creepy_cinematic_impact_2": [
+   "creepy_cinematic_impact_2.wav"
+  ],
+  "u_impact_creepy_synthetic_cinematic_impact_1": [
+   "creepy_synthetic_cinematic_impact_1.wav"
+  ],
+  "u_impact_dark_cinematic_impact_1": [
+   "dark_cinematic_impact_1.wav"
+  ],
+  "u_impact_dark_cinematic_impact_2": [
+   "dark_cinematic_impact_2.wav"
+  ],
+  "u_impact_dark_cinematic_impact_3": [
+   "dark_cinematic_impact_3.wav"
+  ],
+  "u_impact_deep_cinematic_impact_1": [
+   "deep_cinematic_impact_1.wav"
+  ],
+  "u_impact_deep_cinematic_impact_2": [
+   "deep_cinematic_impact_2.wav"
+  ],
+  "u_impact_deep_cinematic_impact_3": [
+   "deep_cinematic_impact_3.wav"
+  ],
+  "u_impact_heavy_cinematic_impact_1": [
+   "heavy_cinematic_impact_1.wav"
+  ],
+  "u_impact_heavy_cinematic_impact_2": [
+   "heavy_cinematic_impact_2.wav"
+  ],
+  "u_impact_large_synthetic_cinematic_impact_1": [
+   "large_synthetic_cinematic_impact_1.wav"
+  ],
+  "u_impact_large_synthetic_cinematic_impact_2": [
+   "large_synthetic_cinematic_impact_2.wav"
+  ],
+  "u_impact_light_horror_piano_cinematic_impact_": [
+   "light_horror_piano_cinematic_impact_1.wav",
+   "light_horror_piano_cinematic_impact_2.wav",
+   "light_horror_piano_cinematic_impact_3.wav"
+  ],
+  "u_impact_light_tension_cinematic_impact_1": [
+   "light_tension_cinematic_impact_1.wav"
+  ],
+  "u_impact_light_tension_cinematic_impact_2": [
+   "light_tension_cinematic_impact_2.wav"
+  ],
+  "u_impact_light_tension_cinematic_impact_3": [
+   "light_tension_cinematic_impact_3.wav"
+  ],
+  "u_impact_massive_cinematic_impact_1": [
+   "massive_cinematic_impact_1.wav"
+  ],
+  "u_impact_massive_cinematic_impact_2": [
+   "massive_cinematic_impact_2.wav"
+  ],
+  "u_impact_massive_cinematic_impact_3": [
+   "massive_cinematic_impact_3.wav"
+  ],
+  "u_impact_massive_cinematic_impact_4": [
+   "massive_cinematic_impact_4.wav"
+  ],
+  "u_impact_massive_cinematic_impact_5": [
+   "massive_cinematic_impact_5.wav"
+  ],
+  "u_impact_massive_horror_cinematic_impact_1": [
+   "massive_horror_cinematic_impact_1.wav"
+  ],
+  "u_impact_massive_horror_cinematic_impact_2": [
+   "massive_horror_cinematic_impact_2.wav"
+  ],
+  "u_impact_massive_horror_cinematic_impact_3": [
+   "massive_horror_cinematic_impact_3.wav"
+  ],
+  "u_impact_metallic_cinematic_impact_1": [
+   "metallic_cinematic_impact_1.wav"
+  ],
+  "u_impact_metallic_cinematic_impact_2": [
+   "metallic_cinematic_impact_2.wav"
+  ],
+  "u_impact_metallic_cinematic_impact_3": [
+   "metallic_cinematic_impact_3.wav"
+  ],
+  "u_rev_swell_cinematic_reverse_musical_swell_s": [
+   "cinematic_reverse_musical_swell_short_reverse_06.wav"
+  ],
+  "u_stutter_stutter_epic_title": [
+   "stutter_epic_title.mp3"
+  ],
+  "u_swell_stinger_suspensestringswell_longhi": [
+   "stinger_suspensestringswell_longhi.mp3"
+  ],
+  "u_swell_stinger_suspensestringswell_longlo": [
+   "stinger_suspensestringswell_longlo.mp3"
+  ],
+  "u_swell_stinger_suspensestringswell_medhi": [
+   "stinger_suspensestringswell_medhi.mp3"
+  ],
+  "u_swell_stinger_suspensestringswell_medlo": [
+   "stinger_suspensestringswell_medlo.mp3"
+  ],
+  "u_swell_stinger_suspensestringswell_shorthi": [
+   "stinger_suspensestringswell_shorthi.mp3"
+  ],
+  "u_swell_stinger_suspensestringswell_shortlo": [
+   "stinger_suspensestringswell_shortlo.mp3"
+  ],
+  "whoosh": [
+   "whoosh_1.wav",
+   "whoosh_2.wav",
+   "whoosh_3.wav",
+   "whoosh_4.wav",
+   "whoosh_5.wav"
+  ]
+ },
+ "sfx_dur": {
+  "boom": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "buzz": [
+   0.45,
+   0.45,
+   0.45,
+   0.45,
+   0.45
+  ],
+  "camera": [
+   0.35,
+   0.35,
+   0.35,
+   0.35,
+   0.35
+  ],
+  "cash": [
+   1.2,
+   1.2,
+   1.2,
+   1.2,
+   1.2
+  ],
+  "click": [
+   0.06,
+   0.06,
+   0.06,
+   0.06,
+   0.06
+  ],
+  "pop": [
+   0.16,
+   0.16,
+   0.16,
+   0.16,
+   0.16
+  ],
+  "swoosh": [
+   0.3,
+   0.34,
+   0.38,
+   0.42,
+   0.46
+  ],
+  "ting": [
+   1.1,
+   1.1,
+   1.1,
+   1.1,
+   1.1
+  ],
+  "u_01_boom_geomorphism": [
+   15.0
+  ],
+  "u_02_relaxing_guitar_loop_v5_idoberg": [
+   15.0
+  ],
+  "u_03_descent_whoosh_long": [
+   4.725
+  ],
+  "u_04_riser_wildfire_soundreality": [
+   11.865
+  ],
+  "u_05_downfall_3_soundreality": [
+   9.961
+  ],
+  "u_06_traimory_mega_horn_angry_siren_f": [
+   13.043
+  ],
+  "u_07_large_underwater_explosion_daviddumai": [
+   6.509
+  ],
+  "u_08_epic_hybrid_logo_ivan_luzan": [
+   9.641
+  ],
+  "u_09_cinematic_music_sketches_11_cinematic": [
+   15.0
+  ],
+  "u_10_horror_hit_logo_alex_kizenkov": [
+   9.208
+  ],
+  "u_11_rock_cinematic_lordsonny": [
+   6.095
+  ],
+  "u_12_cinematic_sound_effect_diamond_tunes": [
+   10.333
+  ],
+  "u_13_062864_ese_freesound_community": [
+   6.675
+  ],
+  "u_14_riser_woosh_corporate_moodmode": [
+   10.403
+  ],
+  "u_15_dark_engine_logo_alex_kizenkov": [
+   11.343
+  ],
+  "u_16_soft_piano_100_bpm_royalty_free_music": [
+   15.0
+  ],
+  "u_17_bang_soulprodmusic": [
+   11.964
+  ],
+  "u_18_cinematic_designed_sci_fi_whoosh_tran": [
+   14.604
+  ],
+  "u_19_biodynamic_impact_braam_tonal_dark_br": [
+   8.552
+  ],
+  "u_20_astral_creepy_dark_logo_soulprodmusic": [
+   12.502
+  ],
+  "u_cartoon_cartoon_upright_bass_and_violin_piz": [
+   3.784
+  ],
+  "u_click_mountain_audio_rotating_dial_clicks_s": [
+   0.992,
+   0.835,
+   1.018,
+   1.305,
+   0.887,
+   0.548
+  ],
+  "u_dark_hit_stereo_nuts_dark_cinematic_intro_m": [
+   16.509
+  ],
+  "u_dark_hit_stereo_nuts_dark_cinematic_intro_s": [
+   12.513,
+   8.516
+  ],
+  "u_impact_creepy_cinematic_impact_1": [
+   6.5
+  ],
+  "u_impact_creepy_cinematic_impact_2": [
+   6.0
+  ],
+  "u_impact_creepy_synthetic_cinematic_impact_1": [
+   6.0
+  ],
+  "u_impact_dark_cinematic_impact_1": [
+   7.0
+  ],
+  "u_impact_dark_cinematic_impact_2": [
+   5.5
+  ],
+  "u_impact_dark_cinematic_impact_3": [
+   6.0
+  ],
+  "u_impact_deep_cinematic_impact_1": [
+   5.5
+  ],
+  "u_impact_deep_cinematic_impact_2": [
+   7.0
+  ],
+  "u_impact_deep_cinematic_impact_3": [
+   6.5
+  ],
+  "u_impact_heavy_cinematic_impact_1": [
+   4.0
+  ],
+  "u_impact_heavy_cinematic_impact_2": [
+   4.3
+  ],
+  "u_impact_large_synthetic_cinematic_impact_1": [
+   3.5
+  ],
+  "u_impact_large_synthetic_cinematic_impact_2": [
+   7.5
+  ],
+  "u_impact_light_horror_piano_cinematic_impact_": [
+   6.0,
+   5.5,
+   6.0
+  ],
+  "u_impact_light_tension_cinematic_impact_1": [
+   6.0
+  ],
+  "u_impact_light_tension_cinematic_impact_2": [
+   6.5
+  ],
+  "u_impact_light_tension_cinematic_impact_3": [
+   5.5
+  ],
+  "u_impact_massive_cinematic_impact_1": [
+   6.5
+  ],
+  "u_impact_massive_cinematic_impact_2": [
+   7.5
+  ],
+  "u_impact_massive_cinematic_impact_3": [
+   6.0
+  ],
+  "u_impact_massive_cinematic_impact_4": [
+   6.0
+  ],
+  "u_impact_massive_cinematic_impact_5": [
+   6.5
+  ],
+  "u_impact_massive_horror_cinematic_impact_1": [
+   10.0
+  ],
+  "u_impact_massive_horror_cinematic_impact_2": [
+   8.0
+  ],
+  "u_impact_massive_horror_cinematic_impact_3": [
+   6.0
+  ],
+  "u_impact_metallic_cinematic_impact_1": [
+   10.0
+  ],
+  "u_impact_metallic_cinematic_impact_2": [
+   3.5
+  ],
+  "u_impact_metallic_cinematic_impact_3": [
+   5.0
+  ],
+  "u_rev_swell_cinematic_reverse_musical_swell_s": [
+   2.904
+  ],
+  "u_stutter_stutter_epic_title": [
+   10.504
+  ],
+  "u_swell_stinger_suspensestringswell_longhi": [
+   15.011
+  ],
+  "u_swell_stinger_suspensestringswell_longlo": [
+   15.063
+  ],
+  "u_swell_stinger_suspensestringswell_medhi": [
+   6.554
+  ],
+  "u_swell_stinger_suspensestringswell_medlo": [
+   6.554
+  ],
+  "u_swell_stinger_suspensestringswell_shorthi": [
+   4.545
+  ],
+  "u_swell_stinger_suspensestringswell_shortlo": [
+   4.545
+  ],
+  "whoosh": [
+   0.45,
+   0.53,
+   0.61,
+   0.69,
+   0.77
+  ]
+ },
+ "sfx_user": [
+  {
+   "code": "u_cartoon_cartoon_upright_bass_and_violin_piz",
+   "name": "Cartoon Bass Accent Tưng Tửng",
+   "added": 1793351850.6749227
+  },
+  {
+   "code": "u_dark_hit_stereo_nuts_dark_cinematic_intro_s",
+   "name": "Dark Hit · Stereo Nuts - Dark Cinematic Intro Short 2",
+   "added": 1793351850.660861
+  },
+  {
+   "code": "u_dark_hit_stereo_nuts_dark_cinematic_intro_m",
+   "name": "Dark Hit · Stereo Nuts - Dark Cinematic Intro Main",
+   "added": 1793351850.6578639
+  },
+  {
+   "code": "u_stutter_stutter_epic_title",
+   "name": "Stutter Epic Hit Mở Đầu",
+   "added": 1793351850.6473215
+  },
+  {
+   "code": "u_rev_swell_cinematic_reverse_musical_swell_s",
+   "name": "Reverse Swell Chuyển Cảnh",
+   "added": 1793351850.6321778
+  },
+  {
+   "code": "u_swell_stinger_suspensestringswell_shortlo",
+   "name": "Swell Hồi Hộp · ShortLo",
+   "added": 1793351850.6247463
+  },
+  {
+   "code": "u_swell_stinger_suspensestringswell_shorthi",
+   "name": "Swell Hồi Hộp · ShortHi",
+   "added": 1793351850.622779
+  },
+  {
+   "code": "u_swell_stinger_suspensestringswell_medlo",
+   "name": "Swell Hồi Hộp · MedLo",
+   "added": 1793351850.620747
+  },
+  {
+   "code": "u_swell_stinger_suspensestringswell_medhi",
+   "name": "Swell Hồi Hộp · MedHi",
+   "added": 1793351850.6187446
+  },
+  {
+   "code": "u_swell_stinger_suspensestringswell_longlo",
+   "name": "Swell Hồi Hộp · LongLo",
+   "added": 1793351850.6172233
+  },
+  {
+   "code": "u_swell_stinger_suspensestringswell_longhi",
+   "name": "Swell Hồi Hộp · LongHi",
+   "added": 1793351850.6141987
+  },
+  {
+   "code": "u_click_mountain_audio_rotating_dial_clicks_s",
+   "name": "Tech Click · Sound 6",
+   "added": 1793351850.6066775
+  },
+  {
+   "code": "u_impact_metallic_cinematic_impact_3",
+   "name": "Impact · Metallic Cinematic Impact 3",
+   "added": 1793351850.5926037
+  },
+  {
+   "code": "u_impact_metallic_cinematic_impact_2",
+   "name": "Impact · Metallic Cinematic Impact 2",
+   "added": 1793351850.5896082
+  },
+  {
+   "code": "u_impact_metallic_cinematic_impact_1",
+   "name": "Impact · Metallic Cinematic Impact 1",
+   "added": 1793351850.5868492
+  },
+  {
+   "code": "u_impact_massive_horror_cinematic_impact_3",
+   "name": "Impact · Massive Horror Cinematic Impact 3",
+   "added": 1793351850.578784
+  },
+  {
+   "code": "u_impact_massive_horror_cinematic_impact_2",
+   "name": "Impact · Massive Horror Cinematic Impact 2",
+   "added": 1793351850.5757527
+  },
+  {
+   "code": "u_impact_massive_horror_cinematic_impact_1",
+   "name": "Impact · Massive Horror Cinematic Impact 1",
+   "added": 1793351850.5729563
+  },
+  {
+   "code": "u_impact_massive_cinematic_impact_5",
+   "name": "Impact · Massive Cinematic Impact 5",
+   "added": 1793351850.569956
+  },
+  {
+   "code": "u_impact_massive_cinematic_impact_4",
+   "name": "Impact · Massive Cinematic Impact 4",
+   "added": 1793351850.5673594
+  },
+  {
+   "code": "u_impact_massive_cinematic_impact_3",
+   "name": "Impact · Massive Cinematic Impact 3",
+   "added": 1793351850.565835
+  },
+  {
+   "code": "u_impact_massive_cinematic_impact_2",
+   "name": "Impact · Massive Cinematic Impact 2",
+   "added": 1793351850.5633261
+  },
+  {
+   "code": "u_impact_massive_cinematic_impact_1",
+   "name": "Impact · Massive Cinematic Impact 1",
+   "added": 1793351850.5613277
+  },
+  {
+   "code": "u_impact_light_tension_cinematic_impact_3",
+   "name": "Impact · Light Tension Cinematic Impact 3",
+   "added": 1793351850.5589762
+  },
+  {
+   "code": "u_impact_light_tension_cinematic_impact_2",
+   "name": "Impact · Light Tension Cinematic Impact 2",
+   "added": 1793351850.555949
+  },
+  {
+   "code": "u_impact_light_tension_cinematic_impact_1",
+   "name": "Impact · Light Tension Cinematic Impact 1",
+   "added": 1793351850.5537155
+  },
+  {
+   "code": "u_impact_light_horror_piano_cinematic_impact_",
+   "name": "Impact · Light Horror Piano Cinematic Impact 3",
+   "added": 1793351850.550299
+  },
+  {
+   "code": "u_impact_large_synthetic_cinematic_impact_2",
+   "name": "Impact · Large Synthetic Cinematic Impact 2",
+   "added": 1793351850.5427732
+  },
+  {
+   "code": "u_impact_large_synthetic_cinematic_impact_1",
+   "name": "Impact · Large Synthetic Cinematic Impact 1",
+   "added": 1793351850.5407767
+  },
+  {
+   "code": "u_impact_heavy_cinematic_impact_2",
+   "name": "Impact · Heavy Cinematic Impact 2",
+   "added": 1793351850.5382533
+  },
+  {
+   "code": "u_impact_heavy_cinematic_impact_1",
+   "name": "Impact · Heavy Cinematic Impact 1",
+   "added": 1793351850.5357108
+  },
+  {
+   "code": "u_impact_deep_cinematic_impact_3",
+   "name": "Impact · Deep Cinematic Impact 3",
+   "added": 1793351850.5337076
+  },
+  {
+   "code": "u_impact_deep_cinematic_impact_2",
+   "name": "Impact · Deep Cinematic Impact 2",
+   "added": 1793351850.5312052
+  },
+  {
+   "code": "u_impact_deep_cinematic_impact_1",
+   "name": "Impact · Deep Cinematic Impact 1",
+   "added": 1793351850.5286882
+  },
+  {
+   "code": "u_impact_dark_cinematic_impact_3",
+   "name": "Impact · Dark Cinematic Impact 3",
+   "added": 1793351850.52581
+  },
+  {
+   "code": "u_impact_dark_cinematic_impact_2",
+   "name": "Impact · Dark Cinematic Impact 2",
+   "added": 1793351850.5248063
+  },
+  {
+   "code": "u_impact_dark_cinematic_impact_1",
+   "name": "Impact · Dark Cinematic Impact 1",
+   "added": 1793351850.5218039
+  },
+  {
+   "code": "u_impact_creepy_synthetic_cinematic_impact_1",
+   "name": "Impact · Creepy Synthetic Cinematic Impact 1",
+   "added": 1793351850.5195162
+  },
+  {
+   "code": "u_impact_creepy_cinematic_impact_2",
+   "name": "Impact · Creepy Cinematic Impact 2",
+   "added": 1793351850.5169008
+  },
+  {
+   "code": "u_impact_creepy_cinematic_impact_1",
+   "name": "Impact · Creepy Cinematic Impact 1",
+   "added": 1793351850.5143468
+  },
+  {
+   "code": "u_20_astral_creepy_dark_logo_soulprodmusic",
+   "name": "20_Astral  Creepy Dark Logo - SoulProdMusic",
+   "added": 1792571787.9775393
+  },
+  {
+   "code": "u_19_biodynamic_impact_braam_tonal_dark_br",
+   "name": "19_Biodynamic - Impact, Braam, Tonal, Dark - BryanSantosBreton",
+   "added": 1792571787.5778747
+  },
+  {
+   "code": "u_18_cinematic_designed_sci_fi_whoosh_tran",
+   "name": "18_Cinematic Designed Sci-Fi Whoosh - Transition - NexaWave - RescopicSound",
+   "added": 1792571787.301802
+  },
+  {
+   "code": "u_17_bang_soulprodmusic",
+   "name": "17_Bang - SoulProdMusic",
+   "added": 1792571786.8931193
+  },
+  {
+   "code": "u_16_soft_piano_100_bpm_royalty_free_music",
+   "name": "16_Soft Piano - 100 BPM - royalty_free_music",
+   "added": 1792571786.5114527
+  },
+  {
+   "code": "u_15_dark_engine_logo_alex_kizenkov",
+   "name": "15_Dark Engine Logo - Alex_Kizenkov",
+   "added": 1792571786.0785432
+  },
+  {
+   "code": "u_14_riser_woosh_corporate_moodmode",
+   "name": "14_Riser Woosh Corporate - moodmode",
+   "added": 1792571785.7269733
+  },
+  {
+   "code": "u_13_062864_ese_freesound_community",
+   "name": "13_062864_ESE - freesound_community",
+   "added": 1792571785.3959253
+  },
+  {
+   "code": "u_12_cinematic_sound_effect_diamond_tunes",
+   "name": "12_Cinematic Sound Effect - Diamond_Tunes",
+   "added": 1792571785.1782053
+  },
+  {
+   "code": "u_11_rock_cinematic_lordsonny",
+   "name": "11_Rock Cinematic - LordSonny",
+   "added": 1792571784.8418643
+  },
+  {
+   "code": "u_10_horror_hit_logo_alex_kizenkov",
+   "name": "10_Horror Hit Logo - Alex_Kizenkov",
+   "added": 1792571784.6278114
+  },
+  {
+   "code": "u_09_cinematic_music_sketches_11_cinematic",
+   "name": "09_Cinematic Music Sketches - 11 - Cinematic Percussion Sketch - GregorQuendel",
+   "added": 1792571784.3532224
+  },
+  {
+   "code": "u_08_epic_hybrid_logo_ivan_luzan",
+   "name": "08_Epic Hybrid Logo - Ivan_Luzan",
+   "added": 1792571783.932009
+  },
+  {
+   "code": "u_07_large_underwater_explosion_daviddumai",
+   "name": "07_Large Underwater Explosion - DavidDumaisAudio",
+   "added": 1792571783.6279817
+  },
+  {
+   "code": "u_06_traimory_mega_horn_angry_siren_f",
+   "name": "06_TRAIMORY MEGA HORN Angry Siren (F#)",
+   "added": 1792571783.415981
+  },
+  {
+   "code": "u_05_downfall_3_soundreality",
+   "name": "05_Downfall 3 - SoundReality",
+   "added": 1792571783.0382748
+  },
+  {
+   "code": "u_04_riser_wildfire_soundreality",
+   "name": "04_Riser Wildfire - SoundReality",
+   "added": 1792571782.7255561
+  },
+  {
+   "code": "u_03_descent_whoosh_long",
+   "name": "03_DESCENT Whoosh - Long",
+   "added": 1792571782.378864
+  },
+  {
+   "code": "u_02_relaxing_guitar_loop_v5_idoberg",
+   "name": "02_Relaxing Guitar Loop V5 - IdoBerg",
+   "added": 1792571782.1991122
+  },
+  {
+   "code": "u_01_boom_geomorphism",
+   "name": "01_BOOM Geomorphism",
+   "added": 1792571781.7280977
+  }
+ ],
+ "music": [
+  {
+   "track": "cua_toi/Amy_Winehouse_-_Back_To_Black.mp3",
+   "mood": "cua_toi",
+   "name": "Amy Winehouse - Back To Black"
+  },
+  {
+   "track": "cua_toi/snaptik_vn_7686103609100078337_wm.mp3",
+   "mood": "cua_toi",
+   "name": "snaptik vn 7686103609100078337 wm"
+  },
+  {
+   "track": "gay_can/dramatic_baroque_violin_concerto_chamber_strings_only.mp3",
+   "mood": "gay_can",
+   "name": "dramatic baroque violin concerto chamber strings only"
+  },
+  {
+   "track": "gay_can/dramatic_baroque_violin_concerto_no_timpani.mp3",
+   "mood": "gay_can",
+   "name": "dramatic baroque violin concerto no timpani"
+  },
+  {
+   "track": "gay_can/dramatic_baroque_violin_concerto_no_violin.mp3",
+   "mood": "gay_can",
+   "name": "dramatic baroque violin concerto no violin"
+  },
+  {
+   "track": "gay_can/dramatic_baroque_violin_concerto_strings_only.mp3",
+   "mood": "gay_can",
+   "name": "dramatic baroque violin concerto strings only"
+  },
+  {
+   "track": "gay_can/file_a_2_12_331_trailer_intro_emotional_full.mp3",
+   "mood": "gay_can",
+   "name": "file a 2 12 331 trailer intro emotional full"
+  },
+  {
+   "track": "gay_can/file_b_1_37_331_trailer_intro_emotional_short_1.mp3",
+   "mood": "gay_can",
+   "name": "file b 1 37 331 trailer intro emotional short 1"
+  },
+  {
+   "track": "gay_can/file_c_1_02_331_trailer_intro_emotional_short_2.mp3",
+   "mood": "gay_can",
+   "name": "file c 1 02 331 trailer intro emotional short 2"
+  },
+  {
+   "track": "gay_can/file_d_0_45_331_trailer_intro_emotional_short_3.mp3",
+   "mood": "gay_can",
+   "name": "file d 0 45 331 trailer intro emotional short 3"
+  },
+  {
+   "track": "gay_can/file_e_0_13_331_trailer_intro_emotional_short_4.mp3",
+   "mood": "gay_can",
+   "name": "file e 0 13 331 trailer intro emotional short 4"
+  },
+  {
+   "track": "nang_dong/hinton_nang_dong_1.mp3",
+   "mood": "nang_dong",
+   "name": "hinton nang dong 1"
+  },
+  {
+   "track": "nang_dong/hinton_nang_dong_2.mp3",
+   "mood": "nang_dong",
+   "name": "hinton nang dong 2"
+  },
+  {
+   "track": "nang_dong/sexy_guitar_powerful_vocal_1_red_octopus_ipi_00366181942_zaiks_poland.mp3",
+   "mood": "nang_dong",
+   "name": "sexy guitar powerful vocal 1 red octopus ipi 00366181942 zaiks poland"
+  },
+  {
+   "track": "nang_dong/sexy_guitar_powerful_vocal_2_red_octopus_ipi_00366181942_zaiks_poland.mp3",
+   "mood": "nang_dong",
+   "name": "sexy guitar powerful vocal 2 red octopus ipi 00366181942 zaiks poland"
+  },
+  {
+   "track": "nang_dong/sexy_guitar_powerful_vocal_3_red_octopus_ipi_00366181942_zaiks_poland.mp3",
+   "mood": "nang_dong",
+   "name": "sexy guitar powerful vocal 3 red octopus ipi 00366181942 zaiks poland"
+  },
+  {
+   "track": "nang_dong/sexy_guitar_powerful_vocal_4_red_octopus_ipi_00366181942_zaiks_poland.mp3",
+   "mood": "nang_dong",
+   "name": "sexy guitar powerful vocal 4 red octopus ipi 00366181942 zaiks poland"
+  },
+  {
+   "track": "quang_cao/inspiring_positive_orchestra_1_krzysztof_pietras_ipi_00742598217.mp3",
+   "mood": "quang_cao",
+   "name": "inspiring positive orchestra 1 krzysztof pietras ipi 00742598217"
+  },
+  {
+   "track": "quang_cao/inspiring_positive_orchestra_2_krzysztof_pietras_ipi_00742598217.mp3",
+   "mood": "quang_cao",
+   "name": "inspiring positive orchestra 2 krzysztof pietras ipi 00742598217"
+  },
+  {
+   "track": "quang_cao/inspiring_positive_orchestra_3_krzysztof_pietras_ipi_00742598217.mp3",
+   "mood": "quang_cao",
+   "name": "inspiring positive orchestra 3 krzysztof pietras ipi 00742598217"
+  },
+  {
+   "track": "quang_cao/inspiring_positive_orchestra_4_krzysztof_pietras_ipi_00742598217.mp3",
+   "mood": "quang_cao",
+   "name": "inspiring positive orchestra 4 krzysztof pietras ipi 00742598217"
+  },
+  {
+   "track": "sang_trong/hinton_sang_trong_1.mp3",
+   "mood": "sang_trong",
+   "name": "hinton sang trong 1"
+  },
+  {
+   "track": "sang_trong/hinton_sang_trong_2.mp3",
+   "mood": "sang_trong",
+   "name": "hinton sang trong 2"
+  },
+  {
+   "track": "toi_gian/hinton_toi_gian_1.mp3",
+   "mood": "toi_gian",
+   "name": "hinton toi gian 1"
+  },
+  {
+   "track": "truyen_cam_hung/hinton_truyen_cam_hung_1.mp3",
+   "mood": "truyen_cam_hung",
+   "name": "hinton truyen cam hung 1"
+  },
+  {
+   "track": "truyen_cam_hung/hinton_truyen_cam_hung_2.mp3",
+   "mood": "truyen_cam_hung",
+   "name": "hinton truyen cam hung 2"
+  },
+  {
+   "track": "truyen_cam_hung/inspirational_piano_and_violin_no_drums.mp3",
+   "mood": "truyen_cam_hung",
+   "name": "inspirational piano and violin no drums"
+  },
+  {
+   "track": "truyen_cam_hung/motivational_uplifting_emotional_piano_story.mp3",
+   "mood": "truyen_cam_hung",
+   "name": "motivational uplifting emotional piano story"
+  },
+  {
+   "track": "truyen_cam_hung/sad_piano_background_short_edit.mp3",
+   "mood": "truyen_cam_hung",
+   "name": "sad piano background short edit"
+  },
+  {
+   "track": "vlog_chill/happy_and_fun_summer_reggae_acapella.mp3",
+   "mood": "vlog_chill",
+   "name": "happy and fun summer reggae acapella"
+  },
+  {
+   "track": "vlog_chill/happy_and_fun_summer_reggae_acapella_1min.mp3",
+   "mood": "vlog_chill",
+   "name": "happy and fun summer reggae acapella 1min"
+  },
+  {
+   "track": "vlog_chill/happy_and_fun_summer_reggae_acapella_30sec.mp3",
+   "mood": "vlog_chill",
+   "name": "happy and fun summer reggae acapella 30sec"
+  }
+ ],
+ "templates": {
+  "st_hoat_anh_explainer": {
+   "label": "Kiểu Bùi Hữu Thắng",
+   "preset": "st_hoat_anh_explainer",
+   "music_mood": "nang_dong",
+   "mode": "upload",
+   "user": true,
+   "desc": "Phong cách chuẩn Bùi Hữu Thắng · Hoạt ảnh & Đồ họa AI dày đặc x3 · Cắt gọt chuẩn Reels"
+  },
+  "test_1": {
+   "label": "Kiểu Bùi Hữu Thắng",
+   "preset": "test_1",
+   "music_mood": "nang_dong",
+   "mode": "test1",
+   "user": true,
+   "desc": "Phong cách chuẩn Bùi Hữu Thắng · Chế độ test 1 (HyperFrames & Remotion)"
+  },
+  "test_2": {
+   "label": "Kiểu Bùi Hữu Thắng",
+   "preset": "test_2",
+   "music_mood": "nang_dong",
+   "mode": "test2",
+   "user": true,
+   "desc": "Phong cách chuẩn Bùi Hữu Thắng · Chế độ test 2 (Agentic, Groq Speed & Cloudflare Edge)"
+  },
+  "test_3": {
+   "label": "Kiểu Bùi Hữu Thắng",
+   "preset": "test_3",
+   "music_mood": "toi_gian",
+   "mode": "test3",
+   "user": true,
+   "desc": "Phong cách chuẩn Bùi Hữu Thắng · Chế độ test 3 (Editorial Clean Tech & Content Factory)"
+  }
+ },
+ "presets": {
+  "st_hoat_anh_explainer": "Kiểu Bùi Hữu Thắng",
+  "test_1": "Kiểu Bùi Hữu Thắng",
+  "test_2": "Kiểu Bùi Hữu Thắng",
+  "test_3": "Kiểu Bùi Hữu Thắng"
+ }
+}

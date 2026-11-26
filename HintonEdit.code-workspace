@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "Hinton Edit (Toàn bộ dự án)",
+      "path": "."
+    },
+    {
+      "name": "Giao diện (React / Vite / Remotion)",
+      "path": "renderer"
+    },
+    {
+      "name": "Lõi AI (Python Engine)",
+      "path": "engine"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:Hinton Edit (Toàn bộ dự án)}/.venv/Scripts/python.exe"
+  }
+}

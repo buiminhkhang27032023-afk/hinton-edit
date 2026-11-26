@@ -1,0 +1,87 @@
+{
+  "title": "ĐỪNG ĐỂ AI PHẢN HỒI CHẬM CHẠP NỮA",
+  "scenes": [
+    {
+      "id": "t2_sc_1",
+      "template": "groq_speed_counter",
+      "anim_style": "kinetic_pop",
+      "badge": "01 · BỨT PHÁ TỐC ĐỘ",
+      "title": "ĐỪNG ĐỂ AI PHẢN HỒI CHẬM CHẠP NỮA",
+      "subtitle": "Người dùng sẽ rời bỏ ngay nếu phải chờ 5–10 giây cho mỗi câu trả lời",
+      "items": [
+        "1.250 Tokens/giây xử lý tức thì",
+        "Độ trễ dưới 80ms theo thời gian thực"
+      ],
+      "narration": "Đừng để ứng dụng AI của bạn phản hồi chậm chạp nữa, vì khách hàng sẽ rời bỏ ngay nếu phải chờ đợi quá lâu.",
+      "duration": 6.5
+    },
+    {
+      "id": "t2_sc_2",
+      "template": "agent_harness_flow",
+      "anim_style": "auto",
+      "badge": "02 · KIẾN TRÚC AGENT HARNESS",
+      "title": "ĐIỀU PHỐI ĐA AGENT THÔNG MINH",
+      "subtitle": "Tách riêng Planner, Evaluator và Worker để kiểm soát độ chính xác tuyệt đối",
+      "items": [
+        "Harness kiểm soát luồng suy nghĩ & tool",
+        "Đo lường Evals tự động trước khi xuất bản",
+        "Tiết kiệm 70% token nhờ Sub-Agent",
+        "Gọi công cụ song song không xung đột"
+      ],
+      "narration": "Với kiến trúc Agent Harness đa tầng, hệ thống tự động phân tách nhiệm vụ cho các Sub-Agent chuyên biệt và kiểm soát độ chính xác từng bước.",
+      "duration": 7.5
+    },
+    {
+      "id": "t2_sc_3",
+      "template": "cloudflare_edge_card",
+      "anim_style": "flip_3d",
+      "badge": "03 · HẠ TẦNG EDGE TOÀN CẦU",
+      "title": "PHẢN HỒI GẦN NHƯ TỨC THÌ MỌI NƠI",
+      "subtitle": "Chạy trực tiếp trên hơn 300 điểm mạng toàn cầu mà không cần bảo trì server",
+      "items": [
+        "Inference tại hơn 300 thành phố lớn",
+        "Cam kết không dùng dữ liệu khách hàng train AI",
+        "Tự động mở rộng từ 0 tới hàng triệu user",
+        "Độ trễ mạng chỉ từ 10 đến 30 mili giây"
+      ],
+      "narration": "Nhờ triển khai trực tiếp trên mạng lưới Edge hơn ba trăm thành phố, mọi yêu cầu đều được xử lý gần người dùng nhất với độ trễ cực thấp.",
+      "duration": 7.5
+    },
+    {
+      "id": "t2_sc_4",
+      "template": "viral_code_terminal",
+      "anim_style": "type_stream",
+      "badge": "04 · GIAO THỨC MỞ MCP",
+      "title": "KẾT NỐI DỮ LIỆU TRONG 1 DÒNG LỆNH",
+      "subtitle": "Đưa toàn bộ API và kho kiến thức doanh nghiệp vào Agent qua chuẩn MCP",
+      "items": [
+        "Tự động tra cứu tài liệu nội bộ chính xác",
+        "Đồng bộ thời gian thực với cơ sở dữ liệu",
+        "Chạy an toàn trong môi trường sandbox cô lập"
+      ],
+      "narration": "Chỉ với một dòng lệnh kết nối giao thức MCP, AI lập tức đọc hiểu tài liệu nội bộ và thao tác dữ liệu trong sandbox an toàn.",
+      "duration": 7
+    },
+    {
+      "id": "t2_sc_5",
+      "template": "cyber_bento_metrics",
+      "anim_style": "whip_slide",
+      "badge": "05 · HIỆU QUẢ ĐỘT PHÁ",
+      "title": "TĂNG TỐC VẬN HÀNH GẤP 3.5 LẦN",
+      "subtitle": "Biến quy trình AI thành lợi thế cạnh tranh thực tế ngay hôm nay",
+      "items": [
+        "Tăng trưởng 350% hiệu suất đội ngũ",
+        "Tự động hóa 90% tác vụ lặp lại hằng ngày",
+        "Bảo mật đa lớp chuẩn doanh nghiệp",
+        "Sẵn sàng nhân bản quy mô lớn"
+      ],
+      "narration": "Kết quả thực tế giúp hiệu suất đội ngũ tăng ba trăm năm mươi phần trăm và tự động hóa tới chín mươi phần trăm công việc lặp lại.",
+      "duration": 7
+    }
+  ],
+  "accent_color": "#F59E0B",
+  "aspect": "9:16",
+  "voice": "vi_female",
+  "music_mood": "nang_dong",
+  "fps": 24
+}

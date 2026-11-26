@@ -1,0 +1,104 @@
+{
+  "title": "5 ĐIỀU KHIẾN NHIỀU NGƯỜI CHỌN HINTON GROUP",
+  "scenes": [
+    {
+      "id": "sc_1_hook",
+      "style": "ghost_kinetic",
+      "badge": "01 · SỰ THẬT ĐI LÀM",
+      "title": "ĐI LÀM SỢ NHẤT ĐIỀU GÌ?",
+      "subtitle": "Không phải việc khó — mà là cố mãi chẳng ai thấy ở Hinton Group thì khác",
+      "items": [
+        "Làm thật, ghi nhận thật",
+        "Không đoán ý, không bè phái"
+      ],
+      "narration": "Đi làm sợ nhất không phải áp lực công việc, mà là nỗ lực cả năm vẫn chẳng ai nhìn thấy. Đây là 5 lý do nhiều người chọn gắn bó cùng Hinton Group.",
+      "duration": 9.5
+    },
+    {
+      "id": "sc_2_env",
+      "style": "chapter_editorial",
+      "badge": "02 · ĐIỀU SỐ 1",
+      "title": "NÓI THẲNG, LÀM THẬT, KHÔNG NỊNH NỌT",
+      "subtitle": "Ý kiến của người mới vẫn được đặt lên bàn cân ngang hàng với quản lý",
+      "items": [
+        "Tranh luận thẳng vào việc, không giữ sĩ diện",
+        "Ý tưởng hay được cho thử nghiệm ngay",
+        "Không tốn sức vào chuyện bên lề"
+      ],
+      "narration": "Điều đầu tiên là văn hóa sòng phẳng: dù bạn mới vào hay đã làm lâu, chỉ cần góp ý đúng trọng tâm đều được lắng nghe và áp dụng.",
+      "duration": 8.8
+    },
+    {
+      "id": "sc_3_learn",
+      "style": "versus_split",
+      "badge": "03 · ĐIỀU SỐ 2",
+      "title": "CỌ XÁT THẬT HAY CHỈ CHẠY VIỆC VẶT?",
+      "subtitle": "Sự khác biệt rõ rệt nhất sau 3 tháng đầu tiên bước chân vào đội ngũ",
+      "items": [
+        "Nhiều nơi: Việc lặp đi lặp lại, tự bơi trong mơ hồ",
+        "Tại Hinton Group: Kèm sát 1-1 ngay trên bài toán thật"
+      ],
+      "narration": "Điều thứ hai là tốc độ lên tay: thay vì mất nửa năm chỉ làm việc lặt vặt, bạn được va chạm dự án thật và có người đi trước cầm tay chỉ việc.",
+      "duration": 9.2
+    },
+    {
+      "id": "sc_4_path",
+      "style": "orbital_pillars",
+      "badge": "04 · ĐIỀU SỐ 3",
+      "title": "LỘ TRÌNH RÕ NHƯ BẢN ĐỒ",
+      "subtitle": "Không phải chờ đủ thâm niên mới được nhắc tên cho vị trí cao hơn",
+      "items": [
+        "KPI từng quý công khai",
+        "Review năng lực định kỳ",
+        "Đạt chuẩn là lên bậc"
+      ],
+      "narration": "Điều thứ ba là lộ trình thăng tiến minh bạch: tiêu chí đánh giá đặt sẵn trên bàn, để bạn luôn biết mình cần làm gì để bước sang nấc thang mới.",
+      "duration": 8.6
+    },
+    {
+      "id": "sc_5_team",
+      "style": "bento_grid",
+      "badge": "05 · ĐIỀU SỐ 4",
+      "title": "GẶP CA KHÓ KHÔNG BAO GIỜ ĐƠN ĐỘC",
+      "subtitle": "Áp lực chắc chắn có, nhưng phía sau luôn có đồng đội sẵn sàng chia lửa",
+      "items": [
+        "Hỏi là chỉ, không giấu nghề",
+        "Sẵn sàng gánh giúp lúc gấp",
+        "Cùng chịu trách nhiệm đầu ra"
+      ],
+      "narration": "Điều thứ tư là tinh thần đồng đội đúng nghĩa: khi dự án căng thẳng nhất, mọi người ngồi lại cùng gỡ rối chứ không ai đứng ngoài đổ lỗi.",
+      "duration": 8.5
+    },
+    {
+      "id": "sc_6_pay",
+      "style": "split_showcase",
+      "badge": "06 · ĐIỀU SỐ 5",
+      "title": "CÔNG SỨC ĐỔ RA ĐƯỢC TRẢ SÒNG PHẲNG",
+      "subtitle": "Đãi ngộ gắn liền với giá trị thực tế bạn mang lại cho tập thể",
+      "items": [
+        "Thử việc rõ ràng ngay từ ngày đầu",
+        "Thưởng nóng theo đóng góp nổi bật",
+        "Thu nhập tăng song hành năng lực"
+      ],
+      "narration": "Và điều thứ năm là sự ghi nhận sòng phẳng: mọi nỗ lực tạo ra kết quả thật đều được tưởng thưởng xứng đáng, không hứa suông.",
+      "duration": 8.2
+    },
+    {
+      "id": "sc_7_cta",
+      "style": "quote_spotlight",
+      "badge": "07 · CƠ HỘI CHO BẠN",
+      "title": "CHỌN ĐÚNG ĐỘI ĐỂ ĐI ĐƯỜNG DÀI",
+      "subtitle": "Một năm nữa bạn sẽ cảm ơn quyết định bắt đầu đúng chỗ ngày hôm nay",
+      "items": [
+        "TÌM HIỂU & ỨNG TUYỂN ➔"
+      ],
+      "narration": "Nếu bạn đang tìm một nơi để làm thật, học nhanh và được ghi nhận đúng mức, hãy kết nối với Hinton Group ngay hôm nay nhé.",
+      "duration": 7.6
+    }
+  ],
+  "accent_color": "#00E5FF",
+  "aspect": "9:16",
+  "voice": "vi_female",
+  "music_mood": "nang_dong",
+  "fps": 24
+}

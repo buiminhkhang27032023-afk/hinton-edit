@@ -1,0 +1,834 @@
+{
+  "title": "Bắt đầu hành trình phát triển cùng Hinton Group",
+  "scenes": [
+    {
+      "id": "sc_1_6b96",
+      "style": "ghost_kinetic",
+      "badge": "01 · MỞ ĐẦU",
+      "title": "Bắt đầu hành trình phát triển cùng Hinton Group",
+      "subtitle": "Khám phá ngay năm lý do thiết thực khiến bạn nên chọn gia nhập Hinton Group.",
+      "items": [
+        "Môi trường làm việc chuyên nghiệp",
+        "Cơ hội phát triển bản thân rõ ràng"
+      ],
+      "narration": "Bạn đang tìm kiếm một môi trường làm việc lý tưởng? Hãy cùng khám phá năm điều tuyệt vời khi gia nhập Hinton Group nhé.",
+      "duration": 8.2,
+      "word_times": [
+        [
+          200,
+          382
+        ],
+        [
+          382,
+          603
+        ],
+        [
+          603,
+          784
+        ],
+        [
+          784,
+          1005
+        ],
+        [
+          1005,
+          1187
+        ],
+        [
+          1187,
+          1369
+        ],
+        [
+          1369,
+          1668
+        ],
+        [
+          1668,
+          1849
+        ],
+        [
+          1849,
+          2070
+        ],
+        [
+          2070,
+          2213
+        ],
+        [
+          2213,
+          2620
+        ],
+        [
+          3560,
+          3758
+        ],
+        [
+          3758,
+          3998
+        ],
+        [
+          3998,
+          4239
+        ],
+        [
+          4239,
+          4437
+        ],
+        [
+          4437,
+          4635
+        ],
+        [
+          4635,
+          4875
+        ],
+        [
+          4875,
+          5159
+        ],
+        [
+          5159,
+          5356
+        ],
+        [
+          5356,
+          5554
+        ],
+        [
+          5554,
+          5752
+        ],
+        [
+          5752,
+          5993
+        ],
+        [
+          5993,
+          6319
+        ],
+        [
+          6319,
+          6602
+        ],
+        [
+          6602,
+          6960
+        ]
+      ]
+    },
+    {
+      "id": "sc_2_585b",
+      "style": "chapter_editorial",
+      "badge": "02 · ĐIỀU SỐ 1 & 2",
+      "title": "Môi trường cởi mở và cơ hội học hỏi",
+      "subtitle": "Tận hưởng không gian tôn trọng sự khác biệt cùng vô vàn cơ hội nâng cao năng lực.",
+      "items": [
+        "Điều 1: Môi trường tôn trọng và cởi mở",
+        "Điều 2: Cơ hội học hỏi thực chiến mỗi ngày"
+      ],
+      "narration": "Điều đầu tiên là môi trường luôn tôn trọng và cởi mở. Điểm thứ hai là cơ hội học hỏi thực chiến giúp bạn vững vàng hơn.",
+      "duration": 8.51,
+      "word_times": [
+        [
+          180,
+          427
+        ],
+        [
+          427,
+          630
+        ],
+        [
+          630,
+          877
+        ],
+        [
+          877,
+          1036
+        ],
+        [
+          1036,
+          1239
+        ],
+        [
+          1239,
+          1573
+        ],
+        [
+          1573,
+          1820
+        ],
+        [
+          1820,
+          2023
+        ],
+        [
+          2023,
+          2314
+        ],
+        [
+          2314,
+          2473
+        ],
+        [
+          2473,
+          2676
+        ],
+        [
+          2676,
+          3000
+        ],
+        [
+          3940,
+          4179
+        ],
+        [
+          4179,
+          4376
+        ],
+        [
+          4376,
+          4572
+        ],
+        [
+          4572,
+          4726
+        ],
+        [
+          4726,
+          4881
+        ],
+        [
+          4881,
+          5077
+        ],
+        [
+          5077,
+          5274
+        ],
+        [
+          5274,
+          5471
+        ],
+        [
+          5471,
+          5710
+        ],
+        [
+          5710,
+          5991
+        ],
+        [
+          5991,
+          6230
+        ],
+        [
+          6230,
+          6426
+        ],
+        [
+          6426,
+          6665
+        ],
+        [
+          6665,
+          6904
+        ],
+        [
+          6904,
+          7260
+        ]
+      ]
+    },
+    {
+      "id": "sc_3_87a9",
+      "style": "bento_grid",
+      "badge": "03 · ĐIỀU SỐ 3",
+      "title": "Lộ trình thăng tiến minh bạch, rõ ràng",
+      "subtitle": "Định hướng phát triển sự nghiệp dài hạn với những tiêu chí đánh giá năng lực công bằng.",
+      "items": [
+        "Điều 3: Lộ trình thăng tiến rõ ràng",
+        "Đánh giá công bằng",
+        "Phát triển dài hạn"
+      ],
+      "narration": "Điều thứ ba chính là lộ trình thăng tiến rõ ràng, giúp bạn luôn nhìn thấy hướng đi cụ thể cho sự nghiệp của mình.",
+      "duration": 6.88,
+      "word_times": [
+        [
+          180,
+          409
+        ],
+        [
+          409,
+          597
+        ],
+        [
+          597,
+          745
+        ],
+        [
+          745,
+          1015
+        ],
+        [
+          1015,
+          1163
+        ],
+        [
+          1163,
+          1310
+        ],
+        [
+          1310,
+          1580
+        ],
+        [
+          1580,
+          1849
+        ],
+        [
+          1849,
+          2078
+        ],
+        [
+          2078,
+          2226
+        ],
+        [
+          2226,
+          2560
+        ],
+        [
+          2880,
+          3086
+        ],
+        [
+          3086,
+          3255
+        ],
+        [
+          3255,
+          3460
+        ],
+        [
+          3460,
+          3666
+        ],
+        [
+          3666,
+          3871
+        ],
+        [
+          3871,
+          4113
+        ],
+        [
+          4113,
+          4246
+        ],
+        [
+          4246,
+          4379
+        ],
+        [
+          4379,
+          4548
+        ],
+        [
+          4548,
+          4717
+        ],
+        [
+          4717,
+          4850
+        ],
+        [
+          4850,
+          5128
+        ],
+        [
+          5128,
+          5297
+        ],
+        [
+          5297,
+          5640
+        ]
+      ]
+    },
+    {
+      "id": "sc_4_4c06",
+      "style": "orbital_pillars",
+      "badge": "04 · ĐIỀU SỐ 4",
+      "title": "Đồng đội hỗ trợ nhiệt tình và gắn kết",
+      "subtitle": "Làm việc cùng những người đồng nghiệp giàu kinh nghiệm, luôn sẵn sàng sẻ chia và hỗ trợ.",
+      "items": [
+        "Điều 4: Đồng đội hỗ trợ nhau",
+        "Tinh thần teamwork cao",
+        "Văn hóa gắn kết"
+      ],
+      "narration": "Điều thứ tư không thể thiếu là những người đồng đội luôn tận tâm hỗ trợ, giúp bạn vượt qua mọi thử thách trong công việc.",
+      "duration": 7.05,
+      "word_times": [
+        [
+          180,
+          403
+        ],
+        [
+          403,
+          587
+        ],
+        [
+          587,
+          731
+        ],
+        [
+          731,
+          994
+        ],
+        [
+          994,
+          1178
+        ],
+        [
+          1178,
+          1441
+        ],
+        [
+          1441,
+          1585
+        ],
+        [
+          1585,
+          1848
+        ],
+        [
+          1848,
+          2111
+        ],
+        [
+          2111,
+          2335
+        ],
+        [
+          2335,
+          2519
+        ],
+        [
+          2519,
+          2742
+        ],
+        [
+          2742,
+          2926
+        ],
+        [
+          2926,
+          3110
+        ],
+        [
+          3110,
+          3254
+        ],
+        [
+          3254,
+          3540
+        ],
+        [
+          3880,
+          4064
+        ],
+        [
+          4064,
+          4216
+        ],
+        [
+          4216,
+          4400
+        ],
+        [
+          4400,
+          4552
+        ],
+        [
+          4552,
+          4703
+        ],
+        [
+          4703,
+          4855
+        ],
+        [
+          4855,
+          5072
+        ],
+        [
+          5072,
+          5289
+        ],
+        [
+          5289,
+          5473
+        ],
+        [
+          5473,
+          5780
+        ]
+      ]
+    },
+    {
+      "id": "sc_5_f501",
+      "style": "hyperframes_3d",
+      "badge": "05 · ĐIỀU SỐ 5",
+      "title": "Thu nhập và ghi nhận xứng đáng năng lực",
+      "subtitle": "Chính sách đãi ngộ minh bạch, đảm bảo quyền lợi và tôn vinh đúng mức những đóng góp của bạn.",
+      "items": [
+        "Điều 5: Thu nhập và ghi nhận xứng đáng",
+        "Đãi ngộ minh bạch"
+      ],
+      "narration": "Và điều thứ năm là thu nhập cùng sự ghi nhận luôn xứng đáng với năng lực và những nỗ lực thực tế của bạn.",
+      "duration": 6.64,
+      "word_times": [
+        [
+          200,
+          351
+        ],
+        [
+          351,
+          584
+        ],
+        [
+          584,
+          776
+        ],
+        [
+          776,
+          967
+        ],
+        [
+          967,
+          1118
+        ],
+        [
+          1118,
+          1310
+        ],
+        [
+          1310,
+          1543
+        ],
+        [
+          1543,
+          1776
+        ],
+        [
+          1776,
+          1927
+        ],
+        [
+          1927,
+          2118
+        ],
+        [
+          2118,
+          2351
+        ],
+        [
+          2351,
+          2585
+        ],
+        [
+          2585,
+          2818
+        ],
+        [
+          2818,
+          3051
+        ],
+        [
+          3051,
+          3243
+        ],
+        [
+          3243,
+          3476
+        ],
+        [
+          3476,
+          3808
+        ],
+        [
+          3808,
+          3958
+        ],
+        [
+          3958,
+          4233
+        ],
+        [
+          4233,
+          4383
+        ],
+        [
+          4383,
+          4575
+        ],
+        [
+          4575,
+          4808
+        ],
+        [
+          4808,
+          4959
+        ],
+        [
+          4959,
+          5150
+        ],
+        [
+          5150,
+          5420
+        ]
+      ]
+    },
+    {
+      "id": "sc_6_9d4b",
+      "style": "split_showcase",
+      "badge": "06 · TỔNG KẾT",
+      "title": "Trải nghiệm thực tế và giá trị nhận được",
+      "subtitle": "Sự kết hợp hoàn hảo giữa môi trường làm việc chuyên nghiệp và cơ hội phát triển bền vững.",
+      "items": [
+        "Giá trị thực tế",
+        "Phát triển bền vững"
+      ],
+      "narration": "Tất cả những yếu tố trên đã tạo nên một nơi làm việc đáng tin cậy để bạn yên tâm gắn bó và phát triển sự nghiệp.",
+      "duration": 6.81,
+      "word_times": [
+        [
+          180,
+          367
+        ],
+        [
+          367,
+          514
+        ],
+        [
+          514,
+          781
+        ],
+        [
+          781,
+          968
+        ],
+        [
+          968,
+          1115
+        ],
+        [
+          1115,
+          1342
+        ],
+        [
+          1342,
+          1489
+        ],
+        [
+          1489,
+          1676
+        ],
+        [
+          1676,
+          1863
+        ],
+        [
+          1863,
+          2049
+        ],
+        [
+          2049,
+          2236
+        ],
+        [
+          2236,
+          2423
+        ],
+        [
+          2423,
+          2651
+        ],
+        [
+          2651,
+          2878
+        ],
+        [
+          2878,
+          3065
+        ],
+        [
+          3065,
+          3252
+        ],
+        [
+          3252,
+          3398
+        ],
+        [
+          3398,
+          3585
+        ],
+        [
+          3585,
+          3772
+        ],
+        [
+          3772,
+          3959
+        ],
+        [
+          3959,
+          4146
+        ],
+        [
+          4146,
+          4293
+        ],
+        [
+          4293,
+          4440
+        ],
+        [
+          4440,
+          4667
+        ],
+        [
+          4667,
+          4934
+        ],
+        [
+          4934,
+          5081
+        ],
+        [
+          5081,
+          5540
+        ]
+      ]
+    },
+    {
+      "id": "sc_7_0b62",
+      "style": "quote_spotlight",
+      "badge": "07 · KẾT NỐI",
+      "title": "Gia nhập Hinton Group để phát triển sự nghiệp",
+      "subtitle": "Hãy gửi hồ sơ ngay hôm nay để cùng chúng tôi kiến tạo những giá trị tuyệt vời mới.",
+      "items": [
+        "Ứng tuyển ngay"
+      ],
+      "narration": "Đừng ngần ngại ứng tuyển ngay hôm nay để trở thành một phần của gia đình Hinton Group và bắt đầu chặng đường mới.",
+      "duration": 6.78,
+      "word_times": [
+        [
+          180,
+          405
+        ],
+        [
+          405,
+          630
+        ],
+        [
+          630,
+          856
+        ],
+        [
+          856,
+          1041
+        ],
+        [
+          1041,
+          1306
+        ],
+        [
+          1306,
+          1531
+        ],
+        [
+          1531,
+          1716
+        ],
+        [
+          1716,
+          1902
+        ],
+        [
+          1902,
+          2047
+        ],
+        [
+          2047,
+          2232
+        ],
+        [
+          2232,
+          2497
+        ],
+        [
+          2497,
+          2683
+        ],
+        [
+          2683,
+          2908
+        ],
+        [
+          2908,
+          3093
+        ],
+        [
+          3093,
+          3278
+        ],
+        [
+          3278,
+          3504
+        ],
+        [
+          3504,
+          3809
+        ],
+        [
+          3809,
+          4214
+        ],
+        [
+          4214,
+          4359
+        ],
+        [
+          4359,
+          4544
+        ],
+        [
+          4544,
+          4730
+        ],
+        [
+          4730,
+          4995
+        ],
+        [
+          4995,
+          5260
+        ],
+        [
+          5260,
+          5520
+        ]
+      ]
+    }
+  ],
+  "accent_color": "#00E5FF",
+  "aspect": "9:16",
+  "voice": "vi_female",
+  "music_mood": "nang_dong",
+  "fps": 24,
+  "duration": 50.9,
+  "mp4": "test1_clip_1795659409_56699.mp4"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "test_3",
+  "name": "Chế độ test 3",
+  "desc": "Chế độ test 3 độc lập · Chạy song song · Editorial Clean Tech, Warm Paper #F6F4EE & AI Content Factory",
+  "created": 1795420000.0,
+  "base_template": "editorial",
+  "refs": [],
+  "learn": {
+    "status": "xong",
+    "message": "Đã kích hoạt chế độ test 3 độc lập.",
+    "progress": 1
+  },
+  "params": {
+    "auto_scene": true,
+    "scene_theme": "editorial",
+    "cut_zoom": 1.10,
+    "accent_gap": 1.2,
+    "pace": "gat",
+    "music": true,
+    "music_volume": 0.12,
+    "music_mood": "toi_gian",
+    "sub_enabled": true,
+    "sub_y": 0.72,
+    "sub_size": 0.9,
+    "sub_color": "#1A1A1A",
+    "sub_accent": "#3EA7DA",
+    "sub_style": "highlight_word",
+    "sub_box": true,
+    "text_effect": "scene_check",
+    "sfx": true,
+    "transition": "whoosh_slide",
+    "lut": "none",
+    "layouts": [
+      "pip_card",
+      "leader_card",
+      "broll_full"
+    ],
+    "sfx_on_transition": true,
+    "image_style": "editorial clean tech illustration, warm paper cream aesthetic, pastel blue highlights, minimalist UI card",
+    "scene_density": "high",
+    "scene_outro": true,
+    "image_strategy": "motion_graphics_only",
+    "scenes": true,
+    "min_scenes": 5
+  },
+  "updated": 1795420000.0,
+  "name_auto": false
+}

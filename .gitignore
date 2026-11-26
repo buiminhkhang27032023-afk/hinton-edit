@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+config/settings.json
+projects/*
+!projects/.gitkeep
+models/*
+!models/.gitkeep
+node_modules/
+scratch/
+.temp/
+styles/_da_xoa/
+*.log
+.DS_Store
+Thumbs.db

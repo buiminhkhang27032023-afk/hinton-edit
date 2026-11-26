@@ -1,0 +1,71 @@
+{
+  "title": "SAI LẦM KHI LÀM VIDEO GIÁO DỤC",
+  "scenes": [
+    {
+      "id": "t3_sc_1",
+      "style": "editorial_clean_tech",
+      "badge": "01 · HOOK MỞ ĐẦU",
+      "title": "SAI LẦM KHI LÀM VIDEO GIÁO DỤC",
+      "subtitle": "90% người xem lướt qua chỉ vì hình ảnh quá rối mắt và thiếu điểm nhấn",
+      "items": [
+        "Chữ quá nhỏ, khó đọc trên màn hình điện thoại",
+        "Màu sắc chói gắt khiến người xem mỏi mắt",
+        "Thiếu nhịp ngắt nghỉ giữa các ý chính"
+      ],
+      "narration": "Sai lầm lớn nhất khiến video của bạn bị lướt qua trong ba giây đầu chính là hình ảnh quá rối mắt và thiếu điểm nhấn rõ ràng.",
+      "duration": 6.5
+    },
+    {
+      "id": "t3_sc_2",
+      "style": "amaiteam_matrix_hook",
+      "badge": "02 · CHẤM ĐIỂM RETENTION",
+      "title": "TỐI ƯU HOOK GIỮ CHÂN 96/100",
+      "subtitle": "Áp dụng cấu trúc giữ chân đã được kiểm chứng trên hàng nghìn video chuyển đổi",
+      "items": [
+        "Đặt câu hỏi gây tò mò ngay giây đầu tiên",
+        "Đưa con số cụ thể để tăng độ tin cậy",
+        "Nhân bản nhiều biến thể Hook để thử nghiệm",
+        "Kêu gọi hành động ngắn gọn, trực tiếp"
+      ],
+      "narration": "Bí quyết để đạt điểm giữ chân chín mươi sáu trên một trăm là mở đầu bằng con số cụ thể và chia thông điệp thành ma trận rõ ràng.",
+      "duration": 7.0
+    },
+    {
+      "id": "t3_sc_3",
+      "style": "warm_minimalist_bento",
+      "badge": "03 · HIỆU QUẢ THỰC TẾ",
+      "title": "TĂNG TRƯỞNG VƯỢT TRỘI VỚI EDITORIAL",
+      "subtitle": "Phong cách tối giản ấm áp tạo cảm giác tin cậy ngay từ khung hình đầu tiên",
+      "items": [
+        "Tăng 4.2x thời lượng xem trung bình toàn bài",
+        "Giữ chân 78.5% khán giả qua mốc 3 giây đầu",
+        "Tiết kiệm 85% thời gian dựng đồ họa thủ công",
+        "Đồng bộ nhận diện thương hiệu cao cấp 100%"
+      ],
+      "narration": "Phong cách đồ họa biên tập tối giản giúp tăng gấp bốn phẩy hai lần thời lượng xem trung bình và giữ chân gần tám mươi phần trăm người xem.",
+      "duration": 7.5
+    },
+    {
+      "id": "t3_sc_4",
+      "style": "kinetic_serif_quote",
+      "badge": "04 · TƯ DUY CỐT LÕI",
+      "title": "SỰ ĐƠN GIẢN LÀ ĐỈNH CAO MỚI",
+      "subtitle": "Khán giả không cần hiệu ứng rối rắm, họ cần sự rõ ràng và cảm xúc chân thật",
+      "items": [
+        "Chắt lọc thông điệp cốt lõi",
+        "Nhịp điệu thoáng đãng tinh tế",
+        "Tập trung 100% vào giá trị"
+      ],
+      "narration": "Hãy nhớ rằng sự đơn giản chính là đỉnh cao. Khán giả không cần kỹ xảo cầu kỳ, họ chỉ cần hiểu rõ giá trị bạn mang lại.",
+      "duration": 6.5
+    }
+  ],
+  "accent_color": "#3EA7DA",
+  "bg_color": "#F6F4EE",
+  "text_color": "#1A1A1A",
+  "aspect": "9:16",
+  "voice": "vi_female",
+  "speed": 1.0,
+  "music_mood": "toi_gian",
+  "fps": 24
+}

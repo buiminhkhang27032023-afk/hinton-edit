@@ -1,0 +1,65 @@
+{
+  "id": "hoat_anh_explainer",
+  "name": "Kiểu Bùi Hữu Thắng",
+  "desc": "Phong cách chuẩn Bùi Hữu Thắng · Hoạt ảnh & Đồ họa AI dày đặc x3 · Cắt gọt chuẩn Reels",
+  "created": 1793352940.5465705,
+  "base_template": "dao_tao_nang_dong",
+  "refs": [
+    {
+      "id": "explainer_ref_01",
+      "url": "congnghe.mp4",
+      "title": "Video giải thích có hoạt ảnh minh họa (Explainer Motion Graphics)",
+      "status": "xong",
+      "message": "Hoạt ảnh xen kẽ lời nói, thẻ UI sinh động, nhịp độ lôi cuốn",
+      "metrics": {
+        "duration": 60.0,
+        "width": 1080,
+        "height": 1920,
+        "aspect": "doc",
+        "accent": "#00E5FF",
+        "music": true,
+        "music_mood": "nang_dong"
+      }
+    }
+  ],
+  "learn": {
+    "status": "xong",
+    "message": "Đã thiết lập bộ hoạt ảnh minh họa tự động theo kịch bản.",
+    "progress": 1
+  },
+  "params": {
+    "auto_scene": true,
+    "scene_theme": "glass",
+    "cut_zoom": 1.12,
+    "accent_gap": 1.2,
+    "pace": "gat",
+    "music": true,
+    "music_volume": 0.14,
+    "music_mood": "nang_dong",
+    "sub_enabled": true,
+    "sub_y": 0.72,
+    "sub_size": 0.9,
+    "sub_color": "#FFFFFF",
+    "sub_accent": "#00E5FF",
+    "sub_style": "highlight_word",
+    "sub_box": true,
+    "text_effect": "scene_check",
+    "sfx": true,
+    "transition": "whoosh_slide",
+    "lut": "none",
+    "layouts": [
+      "pip_card",
+      "leader_card",
+      "broll_full"
+    ],
+    "sfx_on_transition": true,
+    "image_style": "vector motion graphic illustration, modern flat tech isometric, clean dynamic UI",
+    "scene_density": "high",
+    "scene_outro": true,
+    "image_strategy": "motion_graphics_only",
+    "scenes": true,
+    "min_scenes": 5
+  },
+  "updated": 1793423473.995959,
+  "name_auto": false
+}

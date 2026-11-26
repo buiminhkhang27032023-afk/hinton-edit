@@ -1,0 +1,74 @@
+{
+  "title": "ĐỪNG DỰNG VIDEO THEO CÁCH CŨ NỮA",
+  "scenes": [
+    {
+      "id": "sc_1",
+      "style": "ghost_kinetic",
+      "badge": "01 · HOOK MỞ ĐẦU",
+      "title": "ĐỪNG DỰNG VIDEO THEO CÁCH CŨ NỮA",
+      "subtitle": "90% người xem lướt qua chỉ vì 3 giây đầu quá nhàm chán",
+      "items": [
+        "Thu hút ánh nhìn ngay lập tức",
+        "Nhịp điệu nhanh, chuyển động liên tục"
+      ],
+      "narration": "Đừng dựng video theo cách cũ nữa, vì chín mươi phần trăm người xem sẽ lướt qua nếu ba giây đầu quá nhàm chán.",
+      "duration": 6
+    },
+    {
+      "id": "sc_2",
+      "style": "versus_split",
+      "badge": "02 · SO SÁNH KHÁC BIỆT",
+      "title": "SỰ KHÁC BIỆT MỘT TRỜI MỘT VỰC",
+      "subtitle": "Tạm biệt cảnh cắt ghép thủ công tốn hàng giờ đồng hồ",
+      "items": [
+        "Cách cũ: Tự cắt từng giây, tìm ảnh mất cả buổi",
+        "Cách mới: AI tự chia cảnh, lồng tiếng trong 1 phút"
+      ],
+      "narration": "Thay vì tự cắt ghép thủ công cả buổi tối, quy trình mới giúp bạn tạo ra video hoàn chỉnh chỉ trong một phút.",
+      "duration": 7
+    },
+    {
+      "id": "sc_3",
+      "style": "big_stat_counter",
+      "badge": "03 · CON SỐ BIẾT NÓI",
+      "title": "HIỆU SUẤT TĂNG GẤP 10 LẦN",
+      "subtitle": "85% thời gian biên tập được tự động hóa hoàn toàn",
+      "items": [
+        "380% Tương tác tự nhiên"
+      ],
+      "narration": "Nhờ hiệu ứng chuyển động thông minh, video tăng ba trăm tám mươi phần trăm tương tác và tiết kiệm tám mươi lăm phần trăm thời gian.",
+      "duration": 7.5
+    },
+    {
+      "id": "sc_4",
+      "style": "browser_mockup",
+      "badge": "04 · QUY TRÌNH THỰC TẾ",
+      "title": "NHẬP Ý TƯỞNG LÀ CÓ VIDEO",
+      "subtitle": "Giao diện trực quan tự động đồng bộ hình ảnh và giọng đọc",
+      "items": [
+        "Phân tích kịch bản thông minh",
+        "Dựng chuyển động đa lớp 60 FPS",
+        "Xuất MP4 sắc nét đa nền tảng"
+      ],
+      "narration": "Bạn chỉ cần nhập chủ đề vào màn hình, hệ thống tự động dựng chuyển động đa lớp và xuất ra thành phẩm sắc nét.",
+      "duration": 7
+    },
+    {
+      "id": "sc_5",
+      "style": "quote_spotlight",
+      "badge": "05 · HÀNH ĐỘNG NGAY",
+      "title": "BẮT ĐẦU TẠO CLIP CỦA BẠN NGAY",
+      "subtitle": "Dẫn đầu xu hướng nội dung AI trước khi mọi người đều biết",
+      "items": [
+        "XUẤT VIDEO NGAY ➔"
+      ],
+      "narration": "Hãy nhập ngay chủ đề của bạn và bấm xuất video để trải nghiệm sức mạnh sáng tạo không giới hạn ngay hôm nay.",
+      "duration": 6.5
+    }
+  ],
+  "accent_color": "#00E5FF",
+  "aspect": "9:16",
+  "voice": "vi_female",
+  "music_mood": "nang_dong",
+  "fps": 24
+}
